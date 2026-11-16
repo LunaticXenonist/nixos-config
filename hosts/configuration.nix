@@ -125,7 +125,7 @@
 
   services.dbus = {
   	implementation = "broker";
-	packages = with pkgs; [gcr];
+	packages = with pkgs; [gcr_3];
   };
 
   # Polkit

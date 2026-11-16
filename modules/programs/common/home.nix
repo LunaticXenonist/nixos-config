@@ -5,14 +5,12 @@
 		./firefox/home.nix
     ./pavucontrol/home.nix
     ./octave/home.nix
-    ./ltspice/home.nix
     ./protonvpn/home.nix
 		./epic-games/home.nix
 		./prismlauncher/home.nix
     ./logisim/home.nix
     ./gimp/home.nix
     ./blueman/home.nix
-		./sidequest/home.nix
 		./ffmpeg/home.nix
 		./yt-dlp/home.nix
     ./prolog/home.nix
@@ -28,6 +26,7 @@
     ./robotics/home.nix
     ./media/home.nix
     ./gcc15/home.nix
+    ./ghc/home.nix
     ./thorium/home.nix
     ./woeusb/home.nix
     ./sideloading/home.nix

@@ -4,7 +4,7 @@
     git = {
   		enable = true;
 	  	lfs.enable = true;
-		signing.format = "openpgp";
+		  signing.format = "openpgp";
   		settings = {
   			user = {
   				name = "Cole Gibbs";
@@ -26,6 +26,12 @@
   				recurse = true;
   			};
   		};
+      includes = [{
+        condition = "gitdir:${config.home.homeDirectory}/Desktop/EDOPro/ProjectIgnis/";
+        contents = {
+          init.defaultBranch = "master";
+        };
+      }];
 	  };
   };
 }

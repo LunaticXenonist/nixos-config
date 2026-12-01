@@ -3,6 +3,6 @@
 		./steam/home.nix
 	];
 	home.packages = [
-		pkgs.deadlock-mod-manager
+    pkgs.edopro
 		];
 }

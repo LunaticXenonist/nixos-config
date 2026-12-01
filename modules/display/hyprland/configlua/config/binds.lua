@@ -11,7 +11,7 @@ hl.bind("SUPER + M", hl.dsp.exec_cmd(store.hyprshutdown))
 
 -- window management
 hl.bind("SUPER + F", 
-  hl.dsp.window.fullscreen(fullscreen, toggle, true, activewindow))
+  hl.dsp.window.fullscreen {fullscreen, toggle, true, activewindow})
 
 -- todo: learn how functions work and fix this
 hl.bind("SUPER + 1", hl.dsp.focus({workspace = 1}))
